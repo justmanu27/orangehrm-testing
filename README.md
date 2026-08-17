@@ -1,66 +1,112 @@
-# ManualTesting-OrangeHRM
+# OrangeHRM – Manual Testing Project
 
-![image](https://www.opensourcecms.com/wp-content/uploads/OrangeHRM-demo-login.png)
+![OrangeHRM](https://www.opensourcecms.com/wp-content/uploads/OrangeHRM-demo-login.png)
 
-This is a Manual Testing Training, which explain and apply <b>STLC</b> different stages in a functional testing process, it has been tested<b> My Info </b> submodule so it will be used by end users in Orange HRM application. Decision Table is the Technique used to search the effects of combinations of different inputs in uploading components (Photograph , Attachment).
+## Project Overview
 
-Really good practise of how using FRS (Functional Requirements Specifications) document in terms of building test scenarios, explaining composition of the Test Plan (as example), creating funtional test cases, executing them and identifying/reporting bugs to be fixed by developer team.
+This project focuses on **manual functional testing of the OrangeHRM application**.
 
-## Clone Project
+The project follows the **Software Testing Life Cycle (STLC)** and covers the complete testing process from requirement analysis and test planning to test execution and defect reporting.
 
-$ git clone https://github.com/JoseMMorales/ManualTesting-OrangeHRM.git
+The **My Info / Employee Self Service (ESS)** module was tested with different functional and input combinations.
 
-$ cd ManualTesting-OrangeHRM
+## Application Under Test
 
-## Application: Orange HRM
+**Application:** OrangeHRM  
+**URL:** https://opensource-demo.orangehrmlive.com/
 
-URL: https://opensource-demo.orangehrmlive.com
+OrangeHRM is a Human Resource Management application used for managing employee-related information and HR activities.
 
--	Human Resource Application
+## Testing Approach
 
--	Developed in MySQL, PHP and Apache HTTP Servers
+The project covers the following QA activities:
 
--	Linux Environment
+- Requirement Analysis using FRS
+- Test Scenario Preparation
+- Test Case Design
+- Test Data Preparation
+- Test Execution
+- Defect Identification and Reporting
+- Requirement Traceability
+- Decision Table Testing
 
-### Two different modules:  
+## Testing Documents
 
-- Admin Module (Just used by HR Team) 
-- ESS (Employee Self Service) Module used by individual employee 
+### 1. Functional Requirement Specification (FRS)
 
-### Pre-requisite
+Analyzed the functional requirements and identified the features and conditions that needed to be tested.
 
-You need to login as Admin account then create ESS user account.
+### 2. Test Scenarios
 
-### ESS user account (Data used)
+Created end-to-end test scenarios covering the major functionalities of the selected module.
 
-Username: pavan@12345
+### 3. Test Cases
 
-Password: pavan@12345
+Designed detailed functional test cases with:
 
+- Test Case ID
+- Test Scenario
+- Preconditions
+- Test Steps
+- Test Data
+- Expected Result
+- Actual Result
+- Pass/Fail Status
 
-## Testing tasks:
+### 4. Test Execution
 
-* <b>Version History:</b> Tab reflecting test case main information and comments
+Executed the test cases and recorded actual results against expected results.
 
-* <b>Test Scenarios:</b> Describes end to end functionality to be tested
+### 5. Defect / Bug Reporting
 
-* <b>Test cases:</b> How to test scenarios – steps to follow up
+Identified failed test cases and documented defects with relevant details such as:
 
-* <b>Test Execution:</b> Execute test Cases registering expected results against actual results registering pass/fail
+- Defect Description
+- Steps to Reproduce
+- Expected Result
+- Actual Result
+- Severity
+- Priority
+- Status
 
-* <b>Bug Report:</b> Identifying defects & reporting them to the developer accordingly
+### 6. Requirement Traceability Matrix
 
-* <b>RTM (Requirement Traceability Matrix):</b> Capturing all requirements proposed by the client and requirement traceability in a single document
+Created an RTM to map requirements with corresponding test scenarios and test cases to ensure test coverage.
 
-* <b>Decision Table:</b> Technique used to test system behavior for different input combinations
+### 7. Decision Table Testing
 
-## Videos related
+Applied **Decision Table Testing** to validate different combinations of input conditions and system behavior.
 
-Tutorial 1:
+## Testing Types & Techniques
 
-https://www.youtube.com/watch?v=7KvTEW243rg
+- Functional Testing
+- Black Box Testing
+- Positive Testing
+- Negative Testing
+- Regression Testing
+- End-to-End Testing
+- Decision Table Testing
+- Boundary / Edge Case Analysis
 
-Tutorial 2:
+## Project Deliverables
 
-https://www.youtube.com/watch?v=UjgnmvhUGYs&t=106s
+The repository contains:
 
+- Functional Requirement Specification
+- Test Plan
+- Test Cases
+- Test Execution Report
+- Bug Report
+- Requirement Traceability Matrix
+- Testing Notes
+
+## Key Learning
+
+This project provided practical experience in the **complete manual testing workflow**, including requirement analysis, test planning, test case design, execution, defect reporting, and requirement traceability.
+
+It also helped strengthen my understanding of **STLC, functional testing, test design techniques, defect lifecycle, and QA documentation**.
+
+## Author
+
+**Manu Shree**  
+Computer Science Undergraduate | Manual QA & Software Testing
